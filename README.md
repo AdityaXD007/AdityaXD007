@@ -122,10 +122,7 @@ Developing and shipping mobile applications with modern mobile development tools
 ## 🏆 GitHub Trophies
 
 <div align="center">
-
-
-<img src="./assets/trophy.svg" width="100%" alt="GitHub Trophies" />
-
+  <img src="./assets/trophy.svg" width="100%" alt="GitHub Trophies" />
 </div>
 
 ---
