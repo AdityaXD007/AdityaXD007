@@ -133,7 +133,7 @@ Developing and shipping mobile applications with modern mobile development tools
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AdityaXD007&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AdityaXD007&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
 </div>
 
