@@ -1,18 +1,144 @@
-# 💫 About Me:
-I am currently a BIT Graduate,<br> with 2+ years experience as a Backend Django Developer,<br>Exploring Data Analysis, Data Science and Machine Learning  
+ <div align="center">
 
+# Aditya Karki
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)]([https://linkedin.com/in/Aditya Karki](https://www.linkedin.com/in/aditya-karki-749444290/)) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:karkikaaditya12345@gmail.com) 
+### Full Stack Developer · Backend Engineer · Indie Builder
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=AdityaXD007&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=AdityaXD007&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=AdityaXD007&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+Building scalable applications, SaaS products, and tools that solve real-world problems.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-aditya--karki.com.np-0D1117?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aditya-karki.com.np)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-0D1117?style=for-the-badge&logo=github)](https://github.com/YOUR_GITHUB_USERNAME)
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=AdityaXD007&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 💫 About Me
+
+I'm a Full Stack Developer currently working at **Pocomat Devineers**, focused on building practical, scalable software products.
+
+I specialize in **Python, Django REST Framework, and modern JavaScript ecosystems**, with experience developing everything from backend architectures and REST APIs to full-stack applications and mobile apps.
+
+I enjoy taking ideas from concept to production, exploring system architecture, and building developer-focused products.
+
+- 💻 Building full-stack applications and SaaS products.
+- ⚙️ Passionate about backend engineering and system design.
+- 🚀 Creator of **DRF LaunchKit**, a Django REST Framework SaaS boilerplate.
+- 📱 Experience shipping applications to Google Play and the Apple App Store.
+- 🧠 Exploring AI-assisted development, scalable architecture, and emerging technologies.
+- 🌏 Based in Pokhara, Nepal.
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+### Languages
+
+<img src="https://skillicons.dev/icons?i=python,js,ts,php,html,css" />
+
+### Backend & Frameworks
+
+<img src="https://skillicons.dev/icons?i=django,fastapi,laravel,nodejs,express" />
+
+### Frontend & Mobile
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,flutter" />
+
+### Databases & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,firebase,docker,nginx,linux" />
+
+### Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel" />
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+### 1. DRF LaunchKit
+**Multi-tenant SaaS Backend Boilerplate**
+
+A production-oriented Django REST Framework foundation designed to accelerate SaaS development.
+
+- Multi-tenant architecture.
+- Stripe subscription and billing integration.
+- Authentication and authorization.
+- Reusable backend foundations.
+- Developer-focused architecture.
+
+**Tech:** Python · Django REST Framework · PostgreSQL · Stripe · Docker
+
+### 2. Yokohama Consultancy Website
+**Full Stack Website & CMS**
+
+A modern consultancy website with a custom content management system.
+
+- Dynamic content management.
+- Featured posts and filtering.
+- Media management.
+- Database-backed content architecture.
+
+**Tech:** Next.js · Django REST Framework · PostgreSQL · Cloudinary
+
+### 3. Solvo POS
+**Point of Sale System**
+
+A business-oriented POS application focused on managing sales and business operations.
+
+**Tech:** Laravel · Next.js
+
+### 4. Mobile Applications
+**Cross-platform Mobile Development**
+
+Developing and shipping mobile applications with modern mobile development tools.
+
+**Tech:** React Native · Expo · Firebase
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=github_dark&hide_border=true" />
+
+<br/>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=github-dark-blue&hide_border=true" />
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=github-compact&hide_border=true" width="100%" />
+
+</div>
+
+---
+
+## 🌐 Socials
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-karki-749444290/)
+
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:karkikaaditya12345@gmail.com)
+
+</div>
+
+<div align="center">
+
+**Building things that matter, one commit at a time.** 🚀
+
+</div>
