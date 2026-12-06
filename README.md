@@ -124,18 +124,7 @@ A Flutter-based Ludo game featuring custom gameplay mechanics and interactive us
 
 `Flutter` `Dart` `Flame`
 
-### 6. Solvo POS
-**Point of Sale System**
-
-A business-focused point-of-sale application designed to streamline sales and operational workflows.
-
-- Developed a full-stack business application.
-- Implemented frontend and backend integration.
-- Focused on practical business management workflows.
-
-`Laravel` `Next.js`
-
-### 7. Multi-Vendor Platform
+### 6. Multi-Vendor Platform
 **Multi-Tenant Vendor Management System**
 
 A multi-vendor platform developed at Everest Technologies with centralized vendor management and branch-level operations.
@@ -147,7 +136,7 @@ A multi-vendor platform developed at Everest Technologies with centralized vendo
 
 `Django` `REST APIs` `PostgreSQL` `Webhooks` `Multi-Tenancy`
 
-### 8. HRMS — In Progress
+### 7. HRMS — In Progress
 **Human Resource Management System**
 
 Leading the development of an HRMS at Pocomat Devineers with a three-member development team.
