@@ -123,7 +123,8 @@ Developing and shipping mobile applications with modern mobile development tools
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=AdityaXD007&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" width="100%" />
+
+<img src="./assets/trophy.svg" width="100%" alt="GitHub Trophies" />
 
 </div>
 
