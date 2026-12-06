@@ -109,7 +109,7 @@ Developing and shipping mobile applications with modern mobile development tools
 
 <img width="49%" src="https://github-readme-stats-rust-psi-86.vercel.app/api?username=AdityaXD007&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdityaXD007&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?](https://github-readme-stats-rust-psi-86.vercel.app/api/top-langs/?)username=AdityaXD007&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/><br/>
 
