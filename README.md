@@ -59,49 +59,105 @@ I enjoy taking ideas from concept to production, exploring system architecture, 
 </div>
 
 ---
-
 ## 🚀 Featured Projects
 
 ### 1. DRF LaunchKit
-**Multi-tenant SaaS Backend Boilerplate**
+**Multi-Tenant SaaS Backend Boilerplate**
 
 A production-oriented Django REST Framework foundation designed to accelerate SaaS development.
 
-- Multi-tenant architecture.
-- Stripe subscription and billing integration.
-- Authentication and authorization.
-- Reusable backend foundations.
-- Developer-focused architecture.
+- Implemented multi-tenant architecture for scalable SaaS applications.
+- Integrated Stripe subscriptions and billing workflows.
+- Built authentication, authorization, and reusable backend components.
+- Designed developer-friendly foundations for rapid SaaS development.
 
 `Python` `Django REST Framework` `PostgreSQL` `Stripe` `Docker`
 
 ### 2. Yokohama Consultancy Website
-**Full Stack Website & CMS**
+**Full-Stack Website & CMS**
 
-A modern consultancy website with a custom content management system.
+A modern consultancy website powered by a custom content management system.
 
-- Dynamic content management.
-- Featured posts and filtering.
-- Media management.
-- Database-backed content architecture.
+- Developed a Next.js frontend with a Django REST Framework backend.
+- Implemented featured posts and dynamic content filtering.
+- Integrated Cloudinary for media management.
+- Used Neon PostgreSQL for database-backed content management.
 
 `Next.js` `Django REST Framework` `PostgreSQL` `Cloudinary`
 
-### 3. Solvo POS
+### 3. SkillSwap
+**Full-Stack Skill-Sharing Platform**
+
+A platform connecting people with similar skills through discovery, communication, and interactive learning.
+
+- Developed skill-based discovery and matching functionality.
+- Implemented real-time messaging using Django Channels.
+- Integrated WebRTC for video communication.
+- Integrated Khalti and Stripe payment gateways.
+- Built a Gemini AI chatbot with Retrieval-Augmented Generation (RAG).
+
+`React` `Django` `Django Channels` `WebRTC` `PostgreSQL` `Stripe` `Khalti` `Gemini AI`
+
+### 4. Teen Patti Tracker
+**Cross-Platform Mobile Application**
+
+A mobile application featuring room-based gameplay and simplified user access.
+
+- Developed using React Native and Expo.
+- Integrated Firebase Authentication with anonymous sign-in.
+- Implemented QR-based room joining.
+- Added local data persistence using AsyncStorage.
+- Managed production releases and OTA updates through EAS Update.
+
+`React Native` `Expo` `Firebase` `AsyncStorage`
+
+### 5. Cheater Ludo
+**Cross-Platform Mobile Game**
+
+A Flutter-based Ludo game featuring custom gameplay mechanics and interactive user experiences.
+
+- Developed using Flutter and the Flame game engine.
+- Implemented a custom dice-roll algorithm.
+- Built interactive gameplay mechanics.
+- Created a gesture-based coach-mark tutorial.
+- Managed mobile release builds and updates.
+
+`Flutter` `Dart` `Flame`
+
+### 6. Solvo POS
 **Point of Sale System**
 
-A business-oriented POS application focused on managing sales and business operations.
+A business-focused point-of-sale application designed to streamline sales and operational workflows.
+
+- Developed a full-stack business application.
+- Implemented frontend and backend integration.
+- Focused on practical business management workflows.
 
 `Laravel` `Next.js`
 
-### 4. Mobile Applications
-**Cross-platform Mobile Development**
+### 7. Multi-Vendor Platform
+**Multi-Tenant Vendor Management System**
 
-Developing and shipping mobile applications with modern mobile development tools.
+A multi-vendor platform developed at Everest Technologies with centralized vendor management and branch-level operations.
 
-`React Native` `Expo` `Firebase`
+- Architected multi-tenant application workflows.
+- Implemented centralized vendor management.
+- Developed branch-level operational workflows.
+- Integrated Nepal Can Move API using webhooks for delivery coordination and event handling.
 
----
+`Django` `REST APIs` `PostgreSQL` `Webhooks` `Multi-Tenancy`
+
+### 8. HRMS — In Progress
+**Human Resource Management System**
+
+Leading the development of an HRMS at Pocomat Devineers with a three-member development team.
+
+- Overseeing system architecture and technology selection.
+- Planning attendance machine integration.
+- Coordinating development of employee and administrative workflows.
+- Working on attendance tracking, leave management, and reporting.
+
+`Django` `Next.js` `PostgreSQL` `Team Leadership`
 
 ## 📊 GitHub Statistics
 
