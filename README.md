@@ -1,19 +1,21 @@
  <div align="center">
 
-# Aditya Karki
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:4834D4,100:00D9FF&height=220&section=header&text=Aditya%20Karki&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Backend%20Engineer%20%7C%20Indie%20Builder&descAlignY=58&descSize=16" width="100%" />
 
-### Full Stack Developer · Backend Engineer · Indie Builder
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=70D9FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Django+%26+DRF+Backend+Engineer;SaaS+Builder+%26+Indie+Developer;Building+things+that+matter" />
 
-Building scalable applications, SaaS products, and tools that solve real-world problems.
+<br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-aditya--karki.com.np-0D1117?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aditya-karki.com.np)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-0D1117?style=for-the-badge&logo=github)](https://github.com/YOUR_GITHUB_USERNAME)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aditya-karki.com.np)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-karki-749444290/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:karkikaaditya12345@gmail.com)
+[![Profile Views](https://komarev.com/ghpvc/?username=AdityaXD007&style=for-the-badge&color=6C63FF)](https://github.com/AdityaXD007)
 
 </div>
 
 ---
 
-## 💫 About Me
+## 👨‍💻 About Me
 
 I'm a Full Stack Developer currently working at **Pocomat Devineers**, focused on building practical, scalable software products.
 
@@ -36,23 +38,23 @@ I enjoy taking ideas from concept to production, exploring system architecture, 
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,php,html,css" />
+<img src="https://skillicons.dev/icons?i=python,js,ts,php,html,css&theme=dark" />
 
 ### Backend & Frameworks
 
-<img src="https://skillicons.dev/icons?i=django,fastapi,laravel,nodejs,express" />
+<img src="https://skillicons.dev/icons?i=django,fastapi,laravel,nodejs,express&theme=dark" />
 
 ### Frontend & Mobile
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,flutter" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux&theme=dark" />
 
 ### Databases & Infrastructure
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,firebase,docker,nginx,linux" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,firebase,docker,nginx,linux&theme=dark" />
 
 ### Tools & Platforms
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel&theme=dark" />
 
 </div>
 
@@ -71,7 +73,7 @@ A production-oriented Django REST Framework foundation designed to accelerate Sa
 - Reusable backend foundations.
 - Developer-focused architecture.
 
-**Tech:** Python · Django REST Framework · PostgreSQL · Stripe · Docker
+`Python` `Django REST Framework` `PostgreSQL` `Stripe` `Docker`
 
 ### 2. Yokohama Consultancy Website
 **Full Stack Website & CMS**
@@ -83,21 +85,21 @@ A modern consultancy website with a custom content management system.
 - Media management.
 - Database-backed content architecture.
 
-**Tech:** Next.js · Django REST Framework · PostgreSQL · Cloudinary
+`Next.js` `Django REST Framework` `PostgreSQL` `Cloudinary`
 
 ### 3. Solvo POS
 **Point of Sale System**
 
 A business-oriented POS application focused on managing sales and business operations.
 
-**Tech:** Laravel · Next.js
+`Laravel` `Next.js`
 
 ### 4. Mobile Applications
 **Cross-platform Mobile Development**
 
 Developing and shipping mobile applications with modern mobile development tools.
 
-**Tech:** React Native · Expo · Firebase
+`React Native` `Expo` `Firebase`
 
 ---
 
@@ -105,13 +107,23 @@ Developing and shipping mobile applications with modern mobile development tools
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AdityaXD007&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=github_dark&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdityaXD007&layout=compact&theme=tokyonight&hide_border=true" />
 
-<br/>
+<br/><br/>
 
-<img width="80%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=github-dark-blue&hide_border=true" />
+<img width="70%" src="https://streak-stats.demolab.com?user=AdityaXD007&theme=tokyonight&hide_border=true&background=0D1117" />
+
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=AdityaXD007&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" width="100%" />
 
 </div>
 
@@ -121,7 +133,21 @@ Developing and shipping mobile applications with modern mobile development tools
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=github-compact&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AdityaXD007&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+
+</div>
+
+---
+
+## 🐍 Watch My Contributions Get Eaten!
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AdityaXD007/AdityaXD007/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AdityaXD007/AdityaXD007/output/github-contribution-grid-snake.svg">
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/AdityaXD007/AdityaXD007/output/github-contribution-grid-snake.svg" width="100%">
+</picture>
 
 </div>
 
@@ -131,14 +157,20 @@ Developing and shipping mobile applications with modern mobile development tools
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-karki-749444290/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-karki-749444290/)
 
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:karkikaaditya12345@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:karkikaaditya12345@gmail.com)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aditya-karki.com.np)
 
 </div>
 
 <div align="center">
 
-**Building things that matter, one commit at a time.** 🚀
+### 💜 Thanks for visiting!
+
+*Building things that matter, one commit at a time.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:4834D4,100:6C63FF&height=100&section=footer" width="100%" />
 
 </div>
