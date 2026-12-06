@@ -1,0 +1,35 @@
+
+name: Generate GitHub Trophies
+
+on:
+  schedule:
+    - cron: "0 1 * * *"
+
+  workflow_dispatch:
+
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Generate Trophy Card
+        uses: soulteary/github-profile-trophy-action@v1
+        with:
+          options: 'username=AdityaXD007&theme=onedark&column=4&margin-w=15&margin-h=15'
+          path: assets/trophy.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit Trophy SVG
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add assets/trophy.svg
+          git diff --cached --quiet || git commit -m "Update GitHub trophies"
+          git push
